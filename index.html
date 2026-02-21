@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unblocker - YouTube & Roblox</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔓 Unblocker</h1>
+            <p>Access YouTube and Roblox anywhere</p>
+        </header>
+
+        <main>
+            <div class="options">
+                <div class="card">
+                    <h2>📹 YouTube Unblocker</h2>
+                    <p>Watch YouTube videos without restrictions</p>
+                    <input type="url" id="youtubeUrl" placeholder="Enter YouTube URL or video ID" />
+                    <button onclick="unblockYoutube()">Unblock YouTube</button>
+                </div>
+
+                <div class="card">
+                    <h2>🎮 Roblox Unblocker</h2>
+                    <p>Play Roblox games without restrictions</p>
+                    <input type="url" id="robloxUrl" placeholder="Enter Roblox URL or game ID" />
+                    <button onclick="unblockRoblox()">Unblock Roblox</button>
+                </div>
+
+                <div class="card">
+                    <h2>🔗 Proxy Unblocker</h2>
+                    <p>Unblocker any website using our proxy</p>
+                    <input type="url" id="proxyUrl" placeholder="Enter any URL" />
+                    <button onclick="unblockProxy()">Unblock Site</button>
+                </div>
+            </div>
+
+            <div id="result" class="result-container"></div>
+        </main>
+
+        <footer>
+            <p>Use responsibly. Check your school/workplace policies.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
